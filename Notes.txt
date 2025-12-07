@@ -1,0 +1,71 @@
+Statistics in DA
+
+1. Statistics helps in collecting, organizing, and summarizing data to make it easier to understand.
+2. It provides tools to identify patterns, trends, and relationships within datasets.
+3. Statistical methods help convert raw data into meaningful insights for decision-making.
+4. It supports prediction and forecasting** by analyzing past data.
+5. Statistics is essential in data analysis** because it forms the foundation for interpreting results accurately.
+Steps in DA
+
+1.Problem Definition: Clearly state what problem you want to solve or what question you want to answer using data.
+
+2.Data Collection: Gather relevant data from reliable sources such as files, databases, surveys, or APIs.
+
+3.Data Understanding: Examine the dataset to understand variables, data types, structure, and basic statistics.
+
+4.Data Cleaning: Remove errors, missing values, duplicates, and inconsistencies to improve data quality.
+
+5.Exploratory Data Analysis (EDA): Analyze data visually and statistically to identify patterns and relationships.
+
+6.Feature Engineering: Create, transform, and select important features to improve model performance.
+
+7.Data Modeling: Apply suitable statistical or machine learning models to make predictions or extract insights.
+
+8.Model Evaluation: Measure model accuracy and reliability using appropriate evaluation metrics.
+
+9.Interpretation of Results: Explain what the results mean in relation to the original problem.
+
+10.Conclusion and Reporting: Summarize findings and present insights clearly for decision-making.
+
+
+
+Notes
+Properties: 
+What is Distribution: It will calc the probability of random variable.
+
+Kurtosis distribution:
+Mesokurtic:kurtosis~=3
+Leptokurtic: kurtosis>3
+Platykurtic: kurtosis <3
+
+Acceptable range of Skewness and kurtosis
+- Fairly symmetrical: -0.5<skewness < 0.5
+- Moderately Skewed : skewness > 1
+                      skewness< -1
+- Mesokurtic : 2< kurtosis < 4
+
+To handle outliers
+-remove
+-keep on decision 
+-keep(transform using transformer)
+  Non normal to normal distribution
+        1. Power transformer from sklearn
+	2. Log function
+	3.numpy(sq,sqroot,cube,exp)functions
+
+Disadvantages:
+- After this stage you cannot apply any analysis .
+	
+
+
+
+
+Implementation of Stastics:
+When to Use:
+Z-Test
+	When sample size > 30
+	population variancce is more
+
+
+Whenever you want to analyse the relavance btw 2 categorical values - Chi sq Test
+
